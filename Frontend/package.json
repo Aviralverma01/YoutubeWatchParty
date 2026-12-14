@@ -1,0 +1,1 @@
+{"scripts":{"start":"parcel index.html","build":"parcel build index.html"},"dependencies":{"@tailwindcss/postcss":"^4.3.5","framer-motion":"^15.0.2","lucide-react":"^1.91.0","react-hot-toast":"^2.6.1","react-router-dom":"^6.30.1","socket.io-client":"^4.8.4","tailwindcss":"^4.3.5"},"devDependencies":{"postcss":"^8.5.35"}}
